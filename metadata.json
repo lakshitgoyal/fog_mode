@@ -1,0 +1,6 @@
+{
+  "name": "Fog Mode",
+  "description": "Helps commuters taking two trains see instantly if a late first train puts their connection at risk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
